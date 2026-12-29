@@ -1,0 +1,2523 @@
+{
+  "spider": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+  "wallpaper": "https://深色壁纸.xxooo.cf/",
+  "warningText": "资源来自网络，所有内容仅供学习使用，请勿用于违法及商业用途，请勿付费购买。",
+  "sites": [
+    {
+      "key": "cy_hetun",
+      "name": "初忆┃河豚4K",
+      "type": 3,
+      "api": "csp_Hetun",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_banyue4k",
+      "name": "初忆┃半月4K",
+      "type": 3,
+      "api": "csp_BanYue4K",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_jisuzhuiju",
+      "name": "初忆┃极速追剧",
+      "type": 3,
+      "api": "csp_JiSuZhuiJu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_huayi",
+      "name": "初忆┃华谊影视",
+      "type": 3,
+      "api": "csp_HuaYi",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_nongmin",
+      "name": "初忆┃农民影视",
+      "type": 3,
+      "api": "csp_NongMin",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "影视解说",
+      "name": "🎬影视解说",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/影视解说.json",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_a80c587d_xqyy.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_fourkmp",
+      "name": "初忆┃4KMP",
+      "type": 3,
+      "api": "csp_FourKMP",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_fengye4k",
+      "name": "初忆┃枫叶4K",
+      "type": 3,
+      "api": "csp_Fengqi4K",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_gulu",
+      "name": "初忆┃咕噜4K",
+      "type": 3,
+      "api": "csp_Gulu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_mofang4k",
+      "name": "初忆┃魔方4K",
+      "type": 3,
+      "api": "csp_Mofang4K",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_yidong4k",
+      "name": "初忆┃移动4K",
+      "type": 3,
+      "api": "csp_Yidong4K",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_tiantang",
+      "name": "初忆┃天堂4K",
+      "type": 3,
+      "api": "csp_Tiantang",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_muou4k",
+      "name": "初忆┃木偶4K",
+      "type": 3,
+      "api": "csp_MuOu4K",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_kishuto",
+      "name": "初忆┃4K聚合",
+      "type": 3,
+      "api": "csp_Kishuto",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_bdys",
+      "name": "初忆┃BD影视",
+      "type": 3,
+      "api": "csp_BDYS",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_gz",
+      "name": "初忆┃瓜子影视",
+      "type": 3,
+      "api": "csp_GZ",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_jianpian",
+      "name": "初忆┃荐片影视",
+      "type": 3,
+      "api": "csp_JianPian",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_jbd",
+      "name": "初忆┃金牌影视",
+      "type": 3,
+      "api": "csp_JBD",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_juzhi",
+      "name": "初忆┃橘汁影视",
+      "type": 3,
+      "api": "csp_JuZhi",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_tegou",
+      "name": "初忆┃特狗影视",
+      "type": 3,
+      "api": "csp_Tegou",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_yutang",
+      "name": "初忆┃鱼塘影视",
+      "type": 3,
+      "api": "csp_Yutang",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_agekkk",
+      "name": "初忆┃4K动漫",
+      "type": 3,
+      "api": "csp_AgeKKK",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "玩偶",
+      "name": "玩偶 • 4K",
+      "type": 3,
+      "api": "csp_Wogg",
+      "ext": {
+        "site": [
+          "https://www.wogg.live",
+          "https://woggpan.888484.xyz",
+          "https://wogg.xxooo.cf",
+          "https://woggpan.xxooo.cf"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "快映",
+      "name": "快映 • 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "ext": {
+        "site": [
+          "http://xsayang.fun",
+          "http://38.76.197.172:12521"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "木偶",
+      "name": "木偶 • 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "ext": {
+        "site": [
+          "https://123.666291.xyz",
+          "https://666.666291.xyz",
+          "https://www.muou.site",
+          "https://www.muou.asia"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "闪电",
+      "name": "闪电 • 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "ext": {
+        "site": [
+          "http://sd.sduc.live",
+          "http://go.sduc.store"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "虎斑",
+      "name": "虎斑 • 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "ext": {
+        "site": [
+          "http://xhban.xyz",
+          "http://38.76.197.172:16969"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "花卷",
+      "name": "花卷 • 4K",
+      "type": 3,
+      "api": "csp_PanWebShareHJ",
+      "ext": {
+        "site": [
+          "https://www.hjzhencai.top",
+          "https://www.huanjuanwp.shop"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "种子",
+      "name": "种子 • 4K",
+      "type": 3,
+      "api": "csp_SeedHub",
+      "ext": {
+        "site": [
+          "https://seedog.cc",
+          "https://seeduck.cc",
+          "https://hubdog.cc"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "七味",
+      "name": "七味 • 4K",
+      "type": 3,
+      "api": "csp_Qiwei",
+      "ext": {
+        "site": [
+          "https://www.75avi.com",
+          "https://www.75mkv.com",
+          "https://www.75dvd.com",
+          "https://www.75film.com",
+          "https://www.75dyw.com"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "立播",
+      "name": "立播 • 4K",
+      "type": 3,
+      "api": "csp_Libvio",
+      "ext": {
+        "site": [
+          "https://libvio.host",
+          "https://www.libvio.to",
+          "https://libviobd.com"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "指南",
+      "name": "指南 • 4K",
+      "type": 3,
+      "api": "csp_4KZhinan",
+      "ext": {
+        "site": [
+          "https://4kzn.com"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "茉莉",
+      "name": "茉莉 • 4K",
+      "type": 3,
+      "api": "csp_HDmoli",
+      "ext": {
+        "site": [
+          "https://www.hdmoli.com",
+          "https://www.hdmoli.pro"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "泡沫",
+      "name": "泡沫 • 4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "ext": {
+        "site": [
+          "https://pomo.mom",
+          "https://pomo4k.mom",
+          "https://www.omo1.cc",
+          "https://www.omo2.cc",
+          "https://www.omo3.cc"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "六维",
+      "name": "六维 • 4K",
+      "type": 3,
+      "api": "csp_New6v",
+      "ext": {
+        "site": [
+          "https://www.xb6v.com",
+          "https://www.hao6v.org"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "搬运",
+      "name": "搬运 • 4K",
+      "type": 3,
+      "api": "csp_BanYunDao",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "港湾",
+      "name": "港湾 • 4K",
+      "type": 3,
+      "api": "csp_DianYingG",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "移动",
+      "name": "移动 • 4K",
+      "type": 3,
+      "api": "csp_Yidong4K",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "即刻",
+      "name": "即刻 • 4K",
+      "type": 3,
+      "api": "csp_Jike",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "双星",
+      "name": "双星 • 4K",
+      "type": 3,
+      "api": "csp_ShuangXing",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "卡卡",
+      "name": "卡卡 • 4K",
+      "type": 3,
+      "api": "csp_KKPan",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "看剧",
+      "name": "看剧 • 影视",
+      "type": 3,
+      "api": "csp_KanJuAI",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "懂片",
+      "name": "懂片 • 影视",
+      "type": 3,
+      "api": "csp_DongPian",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "星辰影视",
+      "name": "星辰 • 影视",
+      "type": 3,
+      "api": "csp_XingChen",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "旺旺影视",
+      "name": "旺旺 • 影视",
+      "type": 3,
+      "api": "csp_Wwys",
+      "ext": "https://vip.wwgz.cn:5200",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "独播影视",
+      "name": "独播 • 影视",
+      "type": 3,
+      "api": "csp_Duboku",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "厂长影视",
+      "name": "厂长 • 影视",
+      "type": 3,
+      "api": "csp_Czsapp",
+      "ext": "https://www.4kcz.com",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "金牌影视",
+      "name": "金牌 • 影视",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "爱看机器人",
+      "name": "爱看 • 影视",
+      "type": 3,
+      "api": "csp_Ikanbot",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_mino",
+      "name": "初忆┃MiNO4K",
+      "type": 3,
+      "api": "csp_MiNO",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "豆豆",
+      "name": "豆豆",
+      "type": 3,
+      "api": "csp_DouDou",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_d6c83427_duo.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "潮 汕",
+      "name": "🥨潮汕",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Bli潮汕.json",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_a80c587d_xqyy.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "演唱会",
+      "name": "🎸演唱会",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/演唱会.json",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_a80c587d_xqyy.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "柠檬",
+      "name": "点我可换源",
+      "type": 3,
+      "api": "csp_Nmvod",
+      "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_05303a64_318ccef14687421637f5.jar",
+      "searchable": 1
+    },
+    {
+      "key": "cy_wasu",
+      "name": "初忆┃华数",
+      "type": 3,
+      "api": "csp_Huasu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_qiwei",
+      "name": "初忆┃七味",
+      "type": 3,
+      "api": "csp_QiWei",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_yunbo808",
+      "name": "初忆┃云播",
+      "type": 3,
+      "api": "csp_YunBo",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "戏 曲",
+      "name": "🎈国粹戏曲",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Blixq.json",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_a80c587d_xqyy.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "相声小品",
+      "name": "🏮相声小品",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Blixs.json",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_a80c587d_xqyy.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_ncat",
+      "name": "初忆┃网飞猫",
+      "type": 3,
+      "api": "csp_Ncat",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_xin6v",
+      "name": "初忆┃新6V",
+      "type": 3,
+      "api": "csp_Xin6v",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_kankanya",
+      "name": "初忆┃看看鸭",
+      "type": 3,
+      "api": "csp_KanKanYa",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_dbku",
+      "name": "初忆┃独播库",
+      "type": 3,
+      "api": "csp_Dbku",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_kanjume",
+      "name": "初忆┃看剧么",
+      "type": 3,
+      "api": "csp_KanJuMe",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_xpg",
+      "name": "初忆┃小苹果",
+      "type": 3,
+      "api": "csp_Xpg",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_xinshixun",
+      "name": "初忆┃新视讯",
+      "type": 3,
+      "api": "csp_XinShiXun",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_yunzhenxiang",
+      "name": "初忆┃云帧享",
+      "type": 3,
+      "api": "csp_YunZhenXiang",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_jcy",
+      "name": "初忆┃囧次元",
+      "type": 3,
+      "api": "csp_JiongCiYuan",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "MTV",
+      "name": "🎧明星┃MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/MTV.json",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_a80c587d_xqyy.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "csp_Bili短剧",
+      "name": "🅱️哔哩短剧",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": "https://raw.giteeusercontent.com/cttv8/ctyl/raw/master/ys/jar/Bili短剧.json",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_a80c587d_xqyy.jar",
+      "searchable": 0,
+      "quickSearch": 0
+    },
+    {
+      "key": "cy_douban",
+      "name": "初忆┃豆瓣荐片",
+      "type": 3,
+      "api": "csp_Douban",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 0,
+      "quickSearch": 0
+    },
+    {
+      "key": "cy_wupingtai",
+      "name": "初忆┃官方聚合",
+      "type": 3,
+      "api": "csp_WuPingTai",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_qiyou",
+      "name": "初忆┃奇优影院",
+      "type": 3,
+      "api": "csp_Qiyou",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_hanjutv",
+      "name": "初忆┃韩剧TV",
+      "type": 3,
+      "api": "csp_HanJuTV",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_dushe",
+      "name": "初忆┃毒舌电影",
+      "type": 3,
+      "api": "csp_DuShe",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_zip0",
+      "name": "初忆┃ZIP0",
+      "type": 3,
+      "api": "csp_Zip0",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_hellosht",
+      "name": "初忆┃K1影院",
+      "type": 3,
+      "api": "csp_Hellosht",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_y5",
+      "name": "初忆┃Y5影院",
+      "type": 3,
+      "api": "csp_Y5",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_dmxq",
+      "name": "初忆┃大米星球",
+      "type": 3,
+      "api": "csp_Dmxq",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_hqdianbo",
+      "name": "初忆┃高清点播",
+      "type": 3,
+      "api": "csp_HQDianBo",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_kanju",
+      "name": "初忆┃看剧AI",
+      "type": 3,
+      "api": "csp_KanjuAI",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_luoxue",
+      "name": "初忆┃洛雪TV",
+      "type": 3,
+      "api": "csp_LuoXueTV",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_nfgc",
+      "name": "初忆┃奈飞工厂",
+      "type": 3,
+      "api": "csp_Nfgc",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_rejutv",
+      "name": "初忆┃热剧TV",
+      "type": 3,
+      "api": "csp_ReJuTV",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_wabibabu",
+      "name": "初忆┃歪比巴卜",
+      "type": 3,
+      "api": "csp_WaBiBaBu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_xiaoji",
+      "name": "初忆┃小鸡看看",
+      "type": 3,
+      "api": "csp_Xiaoji",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_hongguo",
+      "name": "初忆┃红果短剧",
+      "type": 3,
+      "api": "csp_HongGuo",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_dmbs",
+      "name": "初忆┃动漫巴士",
+      "type": 3,
+      "api": "csp_DongManBaShi",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_dmghg",
+      "name": "初忆┃共和动漫",
+      "type": 3,
+      "api": "csp_Dmghg",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "Aid",
+      "name": "急救知识┃刺桐",
+      "type": 3,
+      "api": "csp_FirstAid",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_2dd5f648_26c48_e3487e20_44ba_.jar",
+      "searchable": 0,
+      "quickSearch": 0
+    },
+    {
+      "key": "豆瓣",
+      "name": "豆瓣 • 首页",
+      "type": 3,
+      "api": "csp_Douban",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0
+    },
+    {
+      "key": "本地",
+      "name": "本地 • 视频",
+      "type": 3,
+      "api": "csp_LocalFile",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "哔哩合集",
+      "name": "哔哩 • 合集",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "n": "哔哩合集",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "哔哩视频",
+      "name": "哔哩 • 视频",
+      "type": 3,
+      "api": "csp_BiliYS",
+      "ext": {
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "七猫短剧",
+      "name": "七猫 • 短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "河马短剧",
+      "name": "河马 • 短剧",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "围观短剧",
+      "name": "围观 • 短剧",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "好看短剧",
+      "name": "好看 • 短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "星芽短剧",
+      "name": "星芽 • 短剧",
+      "type": 3,
+      "api": "csp_ShortXingya",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "番社动漫",
+      "name": "番社 • 动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {
+        "请求头": "User-Agent$MOBILE_UA",
+        "编码": "UTF-8",
+        "主页url": "https://dora.xiaoxinbk.com/",
+        "数组": "class=\"card-img-bili\"&&</a>",
+        "标题": "alt=\"&&\"",
+        "图片": "data-url=\"&&\"",
+        "链接": "href=\"&&\"",
+        "线路标题": "mt-0\">&&</h3>",
+        "播放数组": "class=\"card-body button-list\"&&</div>",
+        "播放列表": "<a&&a>",
+        "播放链接": "href=\"&&\"",
+        "播放标题": ">&&</",
+        "分类url": "https://www.dora-video.cn/search/sy/?niandai={year}&cat={class}&tag={cateId}&gaojijiansuo=1&zhuangtai={by}",
+        "分类": "全部$0#动画$20#剧场版$21#MV$22#预告片$23#直播$27#同人$25#民间$26#目录$28#中篇$30",
+        "剧情": "哆啦A梦新番$1#新哆啦A梦 台湾配音$2#哆啦A梦剧场版$3#最新预告片$6#剧场版集合$7#哆啦A梦MV$4#哆啦A梦七小子集合$11#生日特别篇$19#哆啦A梦生日特别篇$12#哆啦美生日特别篇$14#大雄生日特别篇$13#静香生日特别篇$15#胖虎生日特别篇$16#小夫生日特别篇$17#24小时直播$24#哆啦A梦中篇附映$29#哆啦A梦大山版 - 哆啦a梦1979版国语旧版 - 旧版$31#哆啦A梦大山修复&补档区$32#藤子·F·不二雄【其它动画】$33",
+        "排序": "全部$0#完结$2#连载$1#待定$-1"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "稀饭动漫",
+      "name": "稀饭 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeXifan",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "巴士动漫",
+      "name": "巴士 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeBashi",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "吉里动漫",
+      "name": "吉里 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeGiri",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "花子动漫",
+      "name": "花子 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeHuazi",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "漫国动漫",
+      "name": "漫国 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeGHG",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "荐片",
+      "name": "荐片 • 磁力",
+      "type": 3,
+      "api": "csp_JianPian",
+      "ext": {
+        "site": [
+          "https://www.zxfmj.com"
+        ]
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "觅盘",
+      "name": "觅盘 • 搜索",
+      "type": 3,
+      "api": "csp_MiPan",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0
+    },
+    {
+      "key": "88看球",
+      "name": "88 • 看球",
+      "type": 3,
+      "api": "csp_Sports88",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "飞球体育",
+      "name": "飞球 • 体育",
+      "type": 3,
+      "api": "csp_SportsFeiqiu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "瓜子体育",
+      "name": "瓜子 • 体育",
+      "type": 3,
+      "api": "csp_SportsGuazi",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "咖啡体育",
+      "name": "咖啡 • 体育",
+      "type": 3,
+      "api": "csp_SportsKafei",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "球通体育",
+      "name": "球通 • 体育",
+      "type": 3,
+      "api": "csp_SportQiutong",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "呦呦DJ",
+      "name": "呦呦 • DJ",
+      "type": 3,
+      "api": "csp_Djuu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "蜻蜓FM",
+      "name": "蜻蜓 • FM",
+      "type": 3,
+      "api": "csp_QingtingFM",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "听友听书",
+      "name": "听友 • 听书",
+      "type": 3,
+      "api": "csp_TingTingyou",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "堇夏听书",
+      "name": "堇夏 • 听书",
+      "type": 3,
+      "api": "csp_TingJinxia",
+      "ext": "https://m.ting15.com",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "博看听书",
+      "name": "博看 • 听书",
+      "type": 3,
+      "api": "csp_TingBokan",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "戏曲多多",
+      "name": "戏曲 • 多多",
+      "type": 3,
+      "api": "csp_AppLY",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "哔哩哔哩音乐",
+      "name": "哔哩 • 音乐",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "n": "哔哩音乐",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "哔哩哔哩听书",
+      "name": "哔哩 • 听书",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "n": "哔哩听书",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "哔哩哔哩相声",
+      "name": "哔哩 • 相声",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "n": "哔哩相声",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "哔哩哔哩小品",
+      "name": "哔哩 • 小品",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "n": "哔哩小品",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "哔哩哔哩戏曲",
+      "name": "哔哩 • 戏曲",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "n": "哔哩戏曲",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "少儿教育",
+      "name": "少儿 • 教育",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "json": "./json/SEJY.json",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "小学课堂",
+      "name": "小学 • 课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "json": "./json/XXKT.json",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "初中课堂",
+      "name": "初中 • 课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "json": "./json/CZKT.json",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "高中课堂",
+      "name": "高中 • 课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "ext": {
+        "json": "./json/GZKT.json",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "急救教学",
+      "name": "急救 • 教学",
+      "type": 3,
+      "api": "csp_FirstAid",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "养生堂",
+      "name": "养生 • 知识",
+      "type": 3,
+      "api": "csp_YST",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "牛牛资源",
+      "name": "牛牛资源┃刺桐",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "优质资源",
+      "name": "优质资源┃刺桐",
+      "type": 1,
+      "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "OK资源",
+      "name": "OK资源┃刺桐",
+      "type": 1,
+      "api": "https://api.okzyw.net/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "鸭鸭资源",
+      "name": "鸭鸭资源┃刺桐",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "豪华资源",
+      "name": "豪华资源┃刺桐",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "U酷资源",
+      "name": "U酷资源┃刺桐",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "天涯资源",
+      "name": "天涯资源┃刺桐",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "虎牙资源",
+      "name": "虎牙资源┃刺桐",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "无尽资源",
+      "name": "无尽资源┃刺桐",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "火狐资源",
+      "name": "火狐资源┃刺桐",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "最大资源",
+      "name": "最大资源┃刺桐",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_hongguo_bak",
+      "name": "初忆┃红果短剧2",
+      "type": 3,
+      "api": "csp_HongGuoBak",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "热播影视",
+      "name": "热播 • APP",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "ext": {
+        "url": "http://v.rbotv.cn"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "一起影视",
+      "name": "一起 • APP",
+      "type": 3,
+      "api": "csp_AppYQK",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "天鹅",
+      "name": "天鹅 • APP",
+      "type": 3,
+      "api": "csp_AppTe",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "看么",
+      "name": "看么 • APP",
+      "type": 3,
+      "api": "csp_KanJuMe",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "咕噜",
+      "name": "咕噜 • APP",
+      "type": 3,
+      "api": "csp_Gulu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "韩圈",
+      "name": "韩圈 • APP",
+      "type": 3,
+      "api": "csp_Hxq",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "多多",
+      "name": "多多 • APP",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "ext": {
+        "host": "https://dduotv.com",
+        "id": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+        "dev": "com.web.player",
+        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+        "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+        "web-sign": "ddtvf65f3a83d8d9ad6f"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "师兄",
+      "name": "师兄 • APP",
+      "type": 3,
+      "api": "csp_AppV7",
+      "ext": {
+        "host": "http://appp.dsx.ac/ndsx.php",
+        "version": "4.0.6",
+        "version_number": "4006",
+        "pk_id": "com.qdsj.zxt.hzjc",
+        "build_time": "1790053427039",
+        "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
+        "apk_length": "59954699",
+        "platform": "",
+        "platform_version": "TP1A.220624.014",
+        "user_agent": "Dart/3.11 (dart:io)"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "剧圈99",
+      "name": "剧圈 • APP",
+      "type": 3,
+      "api": "csp_App99",
+      "ext": {
+        "host": "http://124.221.3.182:19987/app/bn",
+        "versionName": "1.2.0",
+        "name": "剧圈圈",
+        "package": "com.qingtangxiaozhuan.xyz",
+        "buildNumber": "2002",
+        "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "半日99",
+      "name": "半日 • APP",
+      "type": 3,
+      "api": "csp_App99",
+      "ext": {
+        "host": "http://103.217.190.91:19987/app/bn",
+        "versionName": "3.5.8",
+        "name": "半日闲",
+        "package": "com.yf.lelian",
+        "buildNumber": "2001",
+        "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "蓝鹰",
+      "name": "蓝鹰 • APP",
+      "type": 3,
+      "api": "csp_AppQi",
+      "ext": {
+        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+        "dataKey": "URTv126FWgep6QQy",
+        "dataIv": "URTv126FWgep6QQy",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "蓝鸟",
+      "name": "蓝鸟 • APP",
+      "type": 3,
+      "api": "csp_AppQi",
+      "ext": {
+        "site": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
+        "dataKey": "oW5UxZ5kWVr1DI69",
+        "dataIv": "oW5UxZ5kWVr1DI69",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "星缘",
+      "name": "星梦 • APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": {
+        "site": "https://ys.vidz.asia/yz.txt",
+        "dataKey": "29f93259f461f29c",
+        "dataIv": "29f93259f461f29c"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "茉莉Get",
+      "name": "茉莉 • APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "ext": {
+        "site": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
+        "dataKey": "88689667dce61725",
+        "dataIv": "88689667dce61725",
+        "ua": "ExoPlayerLib/2.18.1"
+      },
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "三六零",
+      "name": "三六零 • 视频",
+      "type": 3,
+      "api": "csp_SP360",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1
+    },
+    {
+      "key": "美剧迷",
+      "name": "美剧迷 • 磁力",
+      "type": 3,
+      "api": "csp_MeijuMi",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "迅雷吧",
+      "name": "迅雷吧 • 磁力",
+      "type": 3,
+      "api": "csp_Xunlei8",
+      "ext": "https://xunlei8.me",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "电影港",
+      "name": "电影港 • 磁力",
+      "type": 3,
+      "api": "csp_DianYingG",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "兔小贝",
+      "name": "兔小贝 • 儿童",
+      "type": 3,
+      "api": "csp_TuXiaoBei",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "贝乐虎",
+      "name": "贝乐虎 • 儿童",
+      "type": 3,
+      "api": "csp_BeiLeHu",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "巨量资源",
+      "name": "巨量资源2┃刺桐",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_zyt",
+      "name": "初忆┃FreeOK",
+      "type": 3,
+      "api": "csp_FreeOK",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "cy_mifun",
+      "name": "初忆┃MiFun动漫",
+      "type": 3,
+      "api": "csp_MiFun",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "ACFun",
+      "name": "ACFun • 合集",
+      "type": 3,
+      "api": "csp_ACFun",
+      "jar": "https://whale-d23.pages.dev/shared/jar/xs_main.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "cy_girigiri",
+      "name": "初忆┃GiriGiri爱动漫",
+      "type": 3,
+      "api": "csp_Girigiri",
+      "jar": "https://whale-d23.pages.dev/shared/jar/cty_main.jar",
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  ],
+  "parses": [
+    {
+      "name": "Json聚合",
+      "type": 3,
+      "url": "Demo"
+    },
+    {
+      "name": "Web聚合",
+      "type": 3,
+      "url": "Web"
+    },
+    {
+      "name": "公众号：肥猫宝贝",
+      "type": 1,
+      "url": "http://json.84jia.com/home/api?type=ys&uid=335253&key=demprsyzBMQRVY0234&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "tucheng",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "tnmb",
+          "seven",
+          "yzm",
+          "aliyun",
+          "RJuMao",
+          "bilibili",
+          "1905",
+          "xinvip",
+          "XAL",
+          "qiqi",
+          "XALS",
+          "YuMi-vip"
+        ]
+      }
+    },
+    {
+      "name": "肥猫最可爱",
+      "type": 1,
+      "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/jx.php?id=2&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "tucheng",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "tnmb",
+          "seven",
+          "yzm",
+          "aliyun",
+          "RJuMao",
+          "bilibili",
+          "1905",
+          "xinvip",
+          "XAL",
+          "qiqi",
+          "XALS",
+          "YuMi-vip"
+        ]
+      }
+    },
+    {
+      "name": "神秘的哥哥们",
+      "type": 1,
+      "url": "http://api.888484.xyz/神秘哥哥/super.php?v=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "tucheng",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "tnmb",
+          "seven",
+          "yzm",
+          "aliyun",
+          "RJuMao",
+          "bilibili",
+          "1905",
+          "xinvip",
+          "XAL",
+          "qiqi",
+          "XALS",
+          "YuMi-vip"
+        ]
+      }
+    },
+    {
+      "name": "免费分享",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "imgo",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "789",
+      "type": 0,
+      "url": "https://m.789bh.com/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "imgo",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "VIP",
+      "type": 0,
+      "url": "https://6.789bh.com/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "imgo",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "米饭",
+      "type": 1,
+      "url": "https://api.json.icu/api/?key=b1f3b1a9e1c0a42ae969db10bd315a95&url=",
+      "ext": {
+        "flag": [
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "芒果"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "虾米",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "imgo",
+          "rx",
+          "ltnb",
+          "bilibili",
+          "1905",
+          "xigua"
+        ]
+      }
+    },
+    {
+      "name": "稻香",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "flag": [
+          "mgtv",
+          "qiyi",
+          "imgo",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "芒果"
+        ],
+        "header": {
+          "User-Agent": "okhttp/3.12.0"
+        }
+      }
+    },
+    {
+      "name": "YuMi-vip🥭",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url=",
+      "ext": {
+        "flag": [
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "芒果"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Mobile Safari/537.36"
+        }
+      }
+    },
+    {
+      "name": "PM",
+      "url": "https://www.playm3u8.cn/jiexi.php?url=",
+      "type": 0,
+      "ext": {
+        "flag": [
+          "qiyi",
+          "imgo",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "sohu",
+          "xigua",
+          "fun",
+          "风行"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0"
+        }
+      },
+      "header": {
+        "User-Agent": "Mozilla/5.0"
+      }
+    },
+    {
+      "name": "全民",
+      "url": "http://api.wpsseo.cn/?v=",
+      "type": 0,
+      "ext": {
+        "flag": [
+          "qiyi",
+          "imgo",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "sohu",
+          "xigua",
+          "fun",
+          "风行"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0"
+        }
+      },
+      "header": {
+        "User-Agent": "Mozilla/5.0"
+      }
+    },
+    {
+      "name": "m3u8",
+      "type": 0,
+      "url": "https://jx.m3u8.tv/jiexi/?url="
+    },
+    {
+      "name": "8090",
+      "url": "https://www.8090.la/8090/?url=",
+      "type": 0,
+      "ext": {
+        "flag": [
+          "qiyi",
+          "imgo",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "sohu",
+          "xigua",
+          "fun",
+          "风行"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0"
+        }
+      },
+      "header": {
+        "User-Agent": "Mozilla/5.0"
+      }
+    },
+    {
+      "name": "看看",
+      "type": 0,
+      "url": "https://jx.m3u8.pw/?url="
+    },
+    {
+      "name": "巧技",
+      "type": 1,
+      "url": "http://pandown.pro/app/kkdy.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "rx",
+          "ltnb",
+          "bilibili",
+          "1905",
+          "xigua"
+        ]
+      }
+    },
+    {
+      "name": "腾云",
+      "type": 1,
+      "url": "https://api.tyun77.cn/api.php/provide/parseDicturl?url=",
+      "ext": {
+        "flag": [
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "芒果"
+        ],
+        "header": {
+          "User-Agent": "okhttp/3.12.0"
+        }
+      }
+    },
+    {
+      "name": "世界",
+      "type": 1,
+      "url": "http://175.178.183.192:84/api/?key=f3913eb3f85a8298b3e6e427b8712b2e&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "mgtv",
+          "YuMi-vip"
+        ]
+      }
+    },
+    {
+      "name": "咸鱼",
+      "type": 0,
+      "url": "https://jx.xyflv.cc/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36",
+          "referer": "https://www.xyflv.cc/"
+        }
+      }
+    },
+    {
+      "name": "云解析",
+      "type": 0,
+      "url": "https://jx.yparse.com/index.php?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"
+        }
+      }
+    },
+    {
+      "name": "飞云",
+      "type": 1,
+      "url": "http://122.228.84.103:7777/api/?key=o9fQb0Jvz0qZzY19Jq&url=",
+      "ext": {
+        "flag": [
+          "FYNB",
+          "mgtv",
+          "qiyi",
+          "imgo",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "亮亮",
+      "type": 1,
+      "url": "http://xiutan.shiyifacai.com/json/qingfeng.php?url=",
+      "ext": {
+        "flag": [
+          "seven"
+        ],
+        "header": {
+          "User-Agent": "Lavf/58.12.100"
+        }
+      }
+    },
+    {
+      "name": "赞赞",
+      "type": 1,
+      "url": "https://vip.yybjs.top/home/api?type=ys&uid=2691400&key=bcmqsvwyzACFIPY368&url=",
+      "ext": {
+        "flag": [
+          "JMZN"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "左岸",
+      "type": 1,
+      "url": "http://122.228.84.103:5829/jx/?url=",
+      "ext": {
+        "flag": [
+          "seven"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    },
+    {
+      "name": "爱豆",
+      "type": 0,
+      "url": "https://jx.aidouer.net/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36",
+          "referer": "https://jiejie.uk/"
+        }
+      }
+    }
+  ],
+  "doh": [
+    {
+      "name": "Google",
+      "url": "https://dns.google/dns-query",
+      "ips": [
+        "8.8.4.4",
+        "8.8.8.8"
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://cloudflare-dns.com/dns-query",
+      "ips": [
+        "1.1.1.1",
+        "1.0.0.1",
+        "2606:4700:4700::1111",
+        "2606:4700:4700::1001"
+      ]
+    },
+    {
+      "name": "AdGuard",
+      "url": "https://dns.adguard.com/dns-query",
+      "ips": [
+        "94.140.14.140",
+        "94.140.14.141"
+      ]
+    },
+    {
+      "name": "DNSWatch",
+      "url": "https://resolver2.dns.watch/dns-query",
+      "ips": [
+        "84.200.69.80",
+        "84.200.70.40"
+      ]
+    },
+    {
+      "name": "Quad9",
+      "url": "https://dns.quad9.net/dns-quer",
+      "ips": [
+        "9.9.9.9",
+        "149.112.112.112"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "name": "hwk",
+      "hosts": [
+        "haiwaikan"
+      ],
+      "regex": [
+        "10.0099",
+        "10.3333",
+        "16.0599",
+        "8.1748",
+        "10.85"
+      ]
+    },
+    {
+      "name": "yqk",
+      "hosts": [
+        "yqk88"
+      ],
+      "regex": [
+        "18.4",
+        "15.1666"
+      ]
+    },
+    {
+      "name": "sn",
+      "hosts": [
+        "suonizy"
+      ],
+      "regex": [
+        "15.1666",
+        "15.2666"
+      ]
+    },
+    {
+      "name": "bf",
+      "hosts": [
+        "bfzy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    },
+    {
+      "name": "xx",
+      "hosts": [
+        "aws.ulivetv.net"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+      ]
+    },
+    {
+      "name": "lz",
+      "hosts": [
+        "vip.lz",
+        "hd.lz",
+        "v.cdnlz1",
+        "v.cdnlz"
+      ],
+      "regex": [
+        "18.5333"
+      ]
+    },
+    {
+      "name": "非凡",
+      "hosts": [
+        "vip.ffzy",
+        "hd.ffzy"
+      ],
+      "regex": [
+        "25.0666"
+      ]
+    },
+    {
+      "name": "hs",
+      "hosts": [
+        "huoshan.com"
+      ],
+      "regex": [
+        "item_id="
+      ]
+    },
+    {
+      "name": "dy",
+      "hosts": [
+        "douyin.com"
+      ],
+      "regex": [
+        "is_play_url="
+      ]
+    },
+    {
+      "name": "nm",
+      "hosts": [
+        "toutiaovod.com"
+      ],
+      "regex": [
+        "video/tos/cn"
+      ]
+    },
+    {
+      "name": "cl",
+      "hosts": [
+        "magnet"
+      ],
+      "regex": [
+        "最 新",
+        "直 播",
+        "更 新"
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "name": "小鲸鱼高清直播（云端更新）",
+      "type": 0,
+      "url": "https://whale-d23.pages.dev/ycm/lives.m3u",
+      "playerType": 1,
+      "epg": "https://live.fanmingming.cn/e.xml",
+      "logo": "https://live.fanmingming.cn/tv/CCTV1.png"
+    },
+    {
+      "name": "肥猫",
+      "type": 0,
+      "url": "http://我不是.肥猫.live/TV/tvzb.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  ]
+}
